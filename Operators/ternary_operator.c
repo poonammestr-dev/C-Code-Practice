@@ -7,6 +7,6 @@ int main()
     int num1, num2, difference=0, sum=0;
 
     /*Accept two numbers from user*/
-    printf("")
+    printf("");
 
 }
