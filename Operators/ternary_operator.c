@@ -4,9 +4,16 @@ otherwise print their sum. Write this program using ternary operator*/
 #include<stdio.h>
 int main()
 {
-    int num1, num2, difference=0, sum=0;
+    int num1, num2, result=0;
 
     /*Accept two numbers from user*/
-    printf("");
+    printf("Enter two numbers : ");
+    scanf("%d %d", &num1, &num2);
+
+    result = (num1 > num2) ? num1-num2 : num1 +num2;
+
+    printf("Result = %d\n", result); 
+    return 0;
 
 }
+
